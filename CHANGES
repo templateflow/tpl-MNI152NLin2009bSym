@@ -1,3 +1,10 @@
+2.0.0 2026-12-08
+  - template_description.json: RRID with its prefix; BIDSVersion 1.11.0,
+    TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line.
+  - template_description.json: ReferencesAndLinks corrected.
+  - New files: README.md.
 
 ## Tue Dec  8 00:00:00 2026 - T1w, T2w and PDw intensities
 The three averages are written again from the MNI's files

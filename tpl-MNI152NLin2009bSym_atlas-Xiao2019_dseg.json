@@ -1,0 +1,9 @@
+{
+  "hemisphere": {
+    "Description": "Anatomical hemisphere of the bilateral subcortical structure.",
+    "Levels": {
+      "L": "left",
+      "R": "right"
+    }
+  }
+}

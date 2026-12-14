@@ -1,0 +1,23 @@
+{
+  "Name": "Allen Human Reference Atlas - 3D, 2020",
+  "License": "CC-BY-4.0",
+  "Description": "Whole-brain 3D parcellation of 141 cortical, subcortical, white-matter, and ventricular structures drawn directly on the 0.5 mm ICBM 2009b Nonlinear Symmetric template (Ding et al., 2020).",
+  "Authors": [
+    "Ding SL",
+    "Royall JJ",
+    "Sunkin SM",
+    "Facer BAC",
+    "Lesnar P",
+    "Bernard A",
+    "Ng L",
+    "Lein ES"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1002/cne.24080",
+    "https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/"
+  ],
+  "RRID": "RRID:SCR_017764"
+}

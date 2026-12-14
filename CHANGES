@@ -1,3 +1,12 @@
+2.0.1 2026-12-14
+  - Added `atlas-AllenHuman2020` (Allen Human Reference Atlas - 3D, 2020 v1.0.0; 141
+    whole-brain structures, CC-BY-4.0, unscaled int16 remapped 1-to-1 via Allen's official
+    ITK-SNAP table with full Allen ontology metadata in `*_dseg.tsv`).
+  - Added `atlas-Xiao2019` (Xiao et al., 2019; 22 bilateral subcortical labels / 11
+    structures from OSF `xkqb3` July 2019 release, CC-BY-4.0, unscaled int16).
+  - Added `tpl-MNI152NLin2009bSym_atlases.tsv`, generated `atlas-*_description.json`,
+    atlas method pages under `docs/atlases/`, and `scripts/curate_atlases.py`.
+
 2.0.0 2026-12-08
   - template_description.json: RRID with its prefix; BIDSVersion 1.11.0,
     TemplateFlowVersion 2.0.0.

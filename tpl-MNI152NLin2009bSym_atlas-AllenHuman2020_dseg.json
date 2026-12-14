@@ -1,0 +1,11 @@
+{
+  "allen_id": {
+    "Description": "Original 32-bit Allen Human Brain Reference Atlas ontology structure ID from annotation_full.nii.gz, mapped bijectively onto contiguous int16 indices 1-141 matching Allen's official itksnap_annotation_full.nii.gz."
+  },
+  "parent_structure_id": {
+    "Description": "Allen ontology structure ID of the parent anatomical structure."
+  },
+  "structure_id_path": {
+    "Description": "Hierarchical path of Allen ontology structure IDs from root to structure."
+  }
+}

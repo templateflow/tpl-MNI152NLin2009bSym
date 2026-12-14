@@ -1,0 +1,23 @@
+index	name	abbreviation	hemisphere
+1	Left red nucleus	RN_L	L
+2	Right red nucleus	RN_R	R
+3	Left substantia nigra	SN_L	L
+4	Right substantia nigra	SN_R	R
+5	Left subthalamic nucleus	STN_L	L
+6	Right subthalamic nucleus	STN_R	R
+7	Left caudate	Caud_L	L
+8	Right caudate	Caud_R	R
+9	Left putamen	Put_L	L
+10	Right putamen	Put_R	R
+11	Left globus pallidus externa	GPe_L	L
+12	Right globus pallidus externa	GPe_R	R
+13	Left globus pallidus interna	GPi_L	L
+14	Right globus pallidus interna	GPi_R	R
+15	Left thalamus	Thal_L	L
+16	Right thalamus	Thal_R	R
+17	Left hippocampus	Hipp_L	L
+18	Right hippocampus	Hipp_R	R
+19	Left nucleus accumbens	NAcc_L	L
+20	Right nucleus accumbens	NAcc_R	R
+21	Left amygdala	Amyg_L	L
+22	Right amygdala	Amyg_R	R

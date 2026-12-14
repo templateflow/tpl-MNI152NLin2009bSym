@@ -55,6 +55,8 @@ percentile was 10000, rounded to whole numbers; they were replaced in December 2
 | Files | Content |
 |---|---|
 | `res-1` `T1w`, `T2w`, `PDw` | The averages, at 0.5 mm (394 × 466 × 378 voxels) |
+| `atlas-AllenHuman2020` `res-1` `dseg` | Allen Human Reference Atlas - 3D, 2020 (141 whole-brain structures, CC-BY-4.0; see `docs/atlases/AllenHuman2020.md`) |
+| `atlas-Xiao2019` `res-1` `dseg` | Xiao et al. (2019) manual subcortical segmentation (22 bilateral labels / 11 structures, CC-BY-4.0; see `docs/atlases/Xiao2019.md`) |
 
 ## License
 
